@@ -29,6 +29,14 @@ android {
         versionName = flutter.versionName
     }
 
+    lint {
+        // Android lint crashes while scanning a plugin's Java sources
+        // (NoSuchMethodError in lint's JavaDocParser), which is a lint bug,
+        // not a problem in this app. Dart code is still checked by
+        // `flutter analyze` and `flutter test` in CI.
+        checkReleaseBuilds = false
+    }
+
     buildTypes {
         release {
             // TODO: Add your own signing config for the release build.

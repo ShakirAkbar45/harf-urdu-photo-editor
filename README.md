@@ -2,6 +2,8 @@
 
 **A modern rebuild of a classic "write Urdu on your photo" Android app.**
 
+**[Try it in your browser](https://shakirakbar45.github.io/harf-urdu-photo-editor/)** · **[Download the APK](https://github.com/ShakirAkbar45/harf-urdu-photo-editor/releases/latest/download/harf.apk)**
+
 Many popular Urdu photo apps on Google Play were built in 2016–2019 and have not been updated since. They still work for some users, but they look dated, show heavy ads, ask for broad storage permission, and are at risk of being hidden or removed because they do not meet Google Play's current target API rules.
 
 Harf is a demo project that shows what that kind of app looks like after a full modernisation: same simple idea, rebuilt from scratch in Flutter with Material 3, current Android requirements and a clean Urdu-first design.
